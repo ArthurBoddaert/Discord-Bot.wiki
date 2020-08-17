@@ -1,1 +1,1 @@
-Development Guide
+This section contains several guides which will help you in using and developing Discord-Bot. 
