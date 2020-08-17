@@ -1,5 +1,6 @@
 ## Installation
-
+There is **two ways** of installing locally the Discord-Bot : 
+* Using Python's virtual environment  
 You can find informations about virtual environment [here](https://docs.python.org/3/library/venv.html)
 
 1. To start, you have to clone the project and go into the folder
