@@ -11,4 +11,4 @@ This wiki is the main source of documentation for developers working with (or co
 |      About      |  Setup  |
 | :-------------: | :-------------: |
 |![help_icon](https://img.icons8.com/material/26/000000/help--v1.png)|![setup_icon](https://img.icons8.com/material-sharp/24/000000/settings.png)|
-| [https://github.com/ArthurBoddaert/Discord-Bot/wiki/About-Discord-Bot](About Discord-Bot)  | Cell  |
+| [About Discord-Bot](https://github.com/ArthurBoddaert/Discord-Bot/wiki/About-Discord-Bot)  | Cell  |
