@@ -1,5 +1,3 @@
-### Python only installation and run
-
 You can find information about virtual environment [here](https://docs.python.org/3/library/venv.html)
 
 1. To start, you have to clone the project and go into the folder
