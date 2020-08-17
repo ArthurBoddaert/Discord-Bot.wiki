@@ -7,6 +7,8 @@ You can find **information about virtual environment** [**here**](https://docs.p
 
 * Using **Docker's container**
 
+We recommend to use docker environment to execute the bot. But you're free to use python virtual environment (venv) as an alternative if you don't want to use docker.
+
 |Docker|Python|
 | :-------------: | :-------------: |
 |![docker_icon](https://img.icons8.com/dusk/64/000000/docker.png)|![python_icon](https://img.icons8.com/color/48/000000/python.png)|
