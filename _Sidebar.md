@@ -8,4 +8,3 @@
   * [Using Docker](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Docker)
   * [Using Python](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Python)
 * [How to add a new command](https://github.com/ArthurBoddaert/Discord-Bot/wiki/How-to-add-a-new-command)
-https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Discord
