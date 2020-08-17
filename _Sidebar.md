@@ -3,6 +3,6 @@
 ***
 [**About Discord-Bot**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/About-Discord-Bot)
 ***
-[**Setup Guide**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Setup-Guide)
+[**Development Guides**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Setup-Guide)
 * [Installation](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Installation)
 * [How to add a new command](https://github.com/ArthurBoddaert/Discord-Bot/wiki/How-to-add-a-new-command)
