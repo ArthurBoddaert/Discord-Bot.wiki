@@ -3,7 +3,7 @@
 ***
 [**About Discord-Bot**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/About-Discord-Bot)
 ***
-[**Development Guides**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Setup-Guide)
+[**Development Guides**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Development-Guides)
 * [Local Installation](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Local-Installation)
   * [Using Docker](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Docker)
   * [Using Python](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Python)
