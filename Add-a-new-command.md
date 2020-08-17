@@ -1,4 +1,3 @@
-# How to add a new command
 ## With a 'cog' file
 [cogs documentation](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html)
 1. Create a new python file in the 'cogs' folder
