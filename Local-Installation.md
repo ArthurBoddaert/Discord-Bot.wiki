@@ -1,9 +1,9 @@
 ## Installation
 There are **two ways** of locally installing the Discord-Bot : 
 
-* Using **Python's virtual environment**
-
 * Using **Docker's container**
+
+* Using **Python's virtual environment**
 
 We **recommend to use docker** environment to execute the bot. But you're free to use python virtual environment (venv) as an alternative if you don't want to use docker.
 
