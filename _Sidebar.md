@@ -14,3 +14,4 @@
 ***
 [**Bot Commands**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Bot-Commands)
   * [Rolelist Command](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Rolelist-Command)
+  * [List Command](https://github.com/ArthurBoddaert/Discord-Bot/wiki/List-Command)
