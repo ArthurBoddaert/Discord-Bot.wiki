@@ -6,6 +6,9 @@
 
 ***
 [**Development Guides**](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Development-Guides)
+* [Bot Setup](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Bot-Setup)
+  * [Create a bot](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Create-a-Bot)
+  * [Invite a bot to a Discord server](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Invite-a-bot-to-a-Discord-server)
 * [Local Installation](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Local-Installation)
   * [Using Docker](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Docker)
   * [Using Python](https://github.com/ArthurBoddaert/Discord-Bot/wiki/Using-Python)
